@@ -1,6 +1,6 @@
 Root project script to publish Kotlin-only library, Gradle 6+ & latest components, multi-module setup.
 
-In order to be publish-able on JCenter, you must add pom closure inside mavenJava closure.
+In order to be publish-able on JCenter, you must add pom closure inside mavenJava closure!
 
 ```gradle
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
