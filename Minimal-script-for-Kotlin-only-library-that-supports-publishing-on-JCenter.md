@@ -62,28 +62,28 @@ subprojects{ // Specify dependencies in project build.gradle
                 from components.java
 
                 pom {
-                    name libraryName
-                    description libraryDescription
-                    url siteUrl
+                    name = libraryName
+                    description = libraryDescription
+                    url = siteUrl
 
                     // Set your license
                     licenses {
                         license {
-                            name licenseName
-                            url licenseUrl
+                            name = licenseName
+                            url = licenseUrl
                         }
                     }
                     developers {
                         developer {
-                            id developerId
-                            name developerName
-                            email developerEmail
+                            id = developerId
+                            name = developerName
+                            email = developerEmail
                         }
                     }
                     scm {
-                        connection gitUrl
-                        developerConnection gitUrl
-                        url siteUrl
+                        connection = gitUrl
+                        developerConnection = gitUrl
+                        url = siteUrl
 
                     }
                 }
