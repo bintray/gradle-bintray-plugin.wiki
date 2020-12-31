@@ -39,7 +39,7 @@ properties.load(project.rootProject.file("local.properties").newDataInputStream(
 
 subprojects{
 
-    if(it.name == "app") return
+    if(it.name == "app") return // Filter out projects you do not want to publish
 
     apply plugin: "com.jfrog.bintray"
     apply plugin: "maven-publish"
