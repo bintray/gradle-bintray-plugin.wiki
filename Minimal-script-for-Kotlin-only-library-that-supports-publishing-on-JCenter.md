@@ -66,7 +66,6 @@ subprojects{ // Specify dependencies in project build.gradle
                     description = libraryDescription
                     url = siteUrl
 
-                    // Set your license
                     licenses {
                         license {
                             name = licenseName
