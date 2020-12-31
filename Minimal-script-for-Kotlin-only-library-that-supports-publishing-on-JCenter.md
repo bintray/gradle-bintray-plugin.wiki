@@ -37,7 +37,7 @@ properties.load(project.rootProject.file("local.properties").newDataInputStream(
 
 
 
-subprojects{
+subprojects{ // Specify dependencies in project build.gradle
 
     if(it.name == "app") return // Filter out projects you do not want to publish
 
